@@ -1,0 +1,16 @@
+==========================================================================
+   SYLHET HERITAGE TEA ESTATE - BATCH DISPATCH NOTE
+   Generated On: 10 December 2026, 06:14 PM
+==========================================================================
+
+Total Green Leaf Logged : 300.00 kg
+Total Made Tea Yield    : 66.00 kg (Yield Ratio: 22%)
+Weighted Avg Tea Rate   : 3105.00 Tk / kg
+Total Estimated Value   : 204930.00 Taka
+--------------------------------------------------------------------------
+ID       Section        Type            Made(kg) Grade            Value(Tk)
+--------------------------------------------------------------------------
+B102     Sreemagal      Export Clonal      22.00 Grade A (Prime)     2530.00
+B101     Sreemangal     Export Clonal      44.00 Grade B (Standard)   202400.00
+==========================================================================
+Prepared using TeaLeaf Pro (Python OOP & File Handling System)
